@@ -53,7 +53,9 @@ Paying visibly buys a shot at winning. The ladder runs from a cheap turbo nudge 
 
 An oil slick spins whoever slides through it, and a weather shift soaks the track and makes the whole field wash wide through the corners. Races loop back to back with a podium and a running tally of the night's champions, and the interface runs in twelve languages.
 
-## Gameplay
+## What it looks like on stream
+
+<img src="stream.webp" alt="Car Race running on a TikTok Live" width="320">
 
 [Watch Car Race gameplay](https://cdn.livecade.io/games/car-race.mp4)
 

@@ -1,10 +1,10 @@
 # Car Race - Interactive TikTok Live Game
 
-> Every viewer drives their own car in a live F1 race.
+> Every viewer drives their own race car on four tracks.
 
 ![Car Race](thumbnail.webp)
 
-Every viewer drives their own car in a live F1 race. Viewers join from chat, each gets a car with their profile picture, and gifts fire turbo, mega and lightning boosts, oil slicks, rain and giant mode. First across the line wins, and the podium crowns the champions of the stream.
+Every viewer drives their own race car with their name and photo on it. Four tracks, a new one each race. Gifts give the sender's car a turbo, wings to fly over everyone or a lightning run, and every race counts for the points table.
 
 **[Play Car Race on Livecade](https://livecade.io/games/car-race/?utm_source=github&utm_medium=readme&utm_campaign=car-race)** - runs as a single browser source in OBS, Streamlabs, or TikTok LIVE Studio. Nothing for viewers to install.
 
@@ -14,61 +14,63 @@ Viewers take part with the actions TikTok already gives them: **comments**, **gi
 
 | Action | What it does |
 | --- | --- |
-| **Join Race** | Puts the viewer on the grid with their own car and profile picture. Free from a comment |
-| **Turbo Boost** | A short burst of speed on the viewer's own car. The entry-level nudge |
-| **Ghost Boost** | Modest speed, but the car phases straight through traffic instead of fighting it |
-| **Giant Mode** | Blows the car up to giant size and makes it immune to oil |
-| **Mega Boost** | A long, powerful boost with a gold aura that genuinely wins races |
-| **Lightning Speed** | The strongest boost in the game, fast enough to pull a car back from the tail of the field |
-| **Oil Slick** | Drops a slick on the track that spins any car sliding through it. Global, so it hits whoever is unlucky |
-| **Weather Shift** | Soaks the track: the whole field slows and washes wide through the corners |
+| **Join Race** | Puts the viewer on the grid with their own car. Free with a comment |
+| **Turbo Boost** | A short push for the sender's car, 4 seconds |
+| **Ghost Boost** | The car turns to glass and drives through the others |
+| **Fly** | The car grows wings and flies over everyone |
+| **Mega Boost** | A long golden run that pushes others aside |
+| **Lightning Speed** | The strongest boost: the sky goes dark and the car shoots off |
+| **Oil Slick** | A barrel lands on the track. Cars that drive over the oil spin, but never the sender's |
+| **Weather Shift** | Rain for 12 seconds: everyone but the sender slows down and slides |
 
 ## How it works
 
 ### A comment puts you on the grid
 
-Viewers join free from chat and get their own car carrying their profile picture, so they can spot themselves in the pack. The registration window extends itself rather than starting an empty race, so a quiet stream still fills up.
+Joining is free. Every viewer gets their own car with their name and photo on it.
 
 ### Gifts boost your own car
 
-Every boost targets the viewer who sent it, so paying buys a real shot at winning. The ladder runs from a cheap turbo nudge up to mega and lightning, strong enough to drag a car back from the tail of the field.
+From a short turbo to wings and a lightning run. The dearer the boost, the stronger it is.
 
-### Cheap hazards hit everyone
+### Every race scores points
 
-Oil slicks and rain cost a fraction of a boost because they are global: a slick spins whoever slides through it, and rain washes the whole field wide through the corners. Chaos anyone in chat can afford.
+The ten fastest viewers score, and the points table runs for the whole stream.
 
 ## About the game
 
-Car Race puts your whole chat on the same starting grid. A comment is enough to join, and every viewer gets their own Formula car carrying their profile picture, so they can find themselves in the pack at a glance and watch their position climb. A registration window opens between races and extends itself rather than starting an empty grid, so a quiet stream still fills up.
+Car Race puts your whole chat on one starting grid. A comment is enough to join, and every viewer gets a car in their own colours with their name and photo. While there are few viewers, extra cars fill the grid, so a race can start even with one.
 
-### The race runs itself, and keeps churning
+### Four tracks, and it stays close
 
-Once the lights go out, cars draft, brake, change lanes and fight for position, so the order keeps moving instead of settling into a train after the first corner.
+A park with a bridge, a desert, a snowy forest and a city at night. Cars drift through the corners, and whoever falls behind gets a small tow, so the order keeps changing until the last lap.
 
-### Every gift targets the gifter's own car
+### Every boost goes to the sender's own car
 
-Paying visibly buys a shot at winning. The ladder runs from a cheap turbo nudge through a ghost that phases through traffic and a giant mode that dwarfs the field, up to mega and lightning boosts strong enough to pull a car back from the tail of the grid. A gift from someone with no car spawns them straight into the live race.
+Turbo is a short push. Ghost drives through the others, Fly grows wings and passes over them, Mega is a long golden run and Lightning is the strongest. The same boost again adds time, and one that comes too late waits for the next race. Whoever sends a boost without a car drives into the race that is running.
 
-### Hazards stay cheap because they hit everyone
+### Points for the whole stream
 
-An oil slick spins whoever slides through it, and a weather shift soaks the track and makes the whole field wash wide through the corners. Races loop back to back with a podium and a running tally of the night's champions, and the interface runs in twelve languages.
+The ten fastest viewers of each race score points, and the table adds them up between races. Oil and rain hit everyone except the viewer who sent them. The words on screen come in twelve languages.
 
 ## What it looks like on stream
 
 <img src="stream.webp" alt="Car Race running on a TikTok Live" width="320">
 
-[Watch Car Race gameplay](https://cdn.livecade.io/games/car-race.mp4)
+[Watch Car Race gameplay](https://cdn.livecade.io/games/car-race-v2.mp4)
 
 ## What you can configure
 
-- **Interface language** - Twelve languages for the on-screen chrome
-- **Laps per race** - From a single sprint lap up to an effectively endless endurance race
-- **Overtaking** - How aggressively the field changes lanes: careful, balanced, or constant overtaking
-- **Registration window** - How long the grid stays open between races for viewers to join
-- **Minimum cars to start** - Below this the registration window extends rather than running an empty race
-- **Maximum cars** - A safety cap on grid size, so a viral moment stays readable
-- **Results screen** - How long the podium and the night's champions stay up between races
-- **Show live positions** - A live leaderboard of the top five with their laps
+- **Interface language** - Twelve languages for the words on screen
+- **Track** - A new one each race, or always the same
+- **Laps per race** - Five by default, about 40 seconds
+- **Extra cars while there are few viewers** - They fill the race up to 8 cars and never score points
+- **Time to join** - How long the grid stays open before each race
+- **Viewers needed to start** - One by default
+- **Most viewers in a race** - Up to 100. The others drive in the next race
+- **Results screen** - How long the winner and the points table stay on screen
+- **Show points table** - The points of the stream, shown between races
+- **Show live positions** - The first three, shown during the race
 
 ## Languages
 
@@ -79,28 +81,28 @@ English, Spanish, Portuguese, French, German, Italian, Indonesian, Arabic, Turki
 <details>
 <summary><strong>How do viewers join Car Race?</strong></summary>
 
-A comment is enough. Every viewer who joins gets their own car carrying their profile picture, so they can find themselves in the pack and follow their position. Joining is free, and the registration window extends itself rather than starting an empty grid.
+With a comment. Each viewer gets a car with their name and photo. Whoever comments during a race drives in the next one.
 
 </details>
 
 <details>
 <summary><strong>Do viewers need to send gifts to play?</strong></summary>
 
-No. Joining and racing are free. Gifts fire boosts on the sender's own car, which is what makes a race worth fighting over and drives gifting while it runs. A gift from someone with no car spawns them straight into the live race.
+No. Joining, racing and scoring points are free. A gift boosts the sender's own car.
 
 </details>
 
 <details>
-<summary><strong>Can a gift actually win someone the race?</strong></summary>
+<summary><strong>Can a gift win the race?</strong></summary>
 
-Yes, and that is the point. The boosts are priced by strength, so a mega or lightning boost is powerful enough to pull a car back from the tail of the field. The natural speed spread between cars is deliberately kept below the cheapest boost so a free car can never out-run a paid one.
+It helps a lot, but it is no guarantee. Mega and Lightning can bring a car from last to first. A short Turbo often is not enough.
 
 </details>
 
 <details>
-<summary><strong>What do the oil slick and rain do?</strong></summary>
+<summary><strong>What do oil and rain do?</strong></summary>
 
-They are global hazards, so they hit the whole field rather than one viewer, which is why they cost a fraction of a boost. A slick spins any car that slides through it, and rain slows everyone and washes cars wide through the corners.
+Oil makes cars spin, and rain slows everyone and makes them slide. Neither touches the viewer who sent it.
 
 </details>
 
